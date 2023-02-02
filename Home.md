@@ -15,9 +15,16 @@ Congratulations! You can use CBUG!
 
 If you find any bugs, please contact us or submit an issue [here](https://github.com/eleanormally/cbug/issues).
 
-<!--
-for later usage on how to set up cbug as a call alone for the terminal
 ***
 
-## In Depth
--->
+## Setting Up `zsh` Alias
+
+Since `cbug` is a terminal program, you can set up an alias to quickly call its path instead of typing the program path each time. This can be done with editing the `.zshrc` file on your Mac. One quick command can create and/or open the file needed.
+
+1. Open the terminal and run `nano ~/.zshrc`. `~/` specifically looks through the home directory to find/create it. It should look like this (but it might have other text depending on what you've done before):
+![nano ~/.zshrc](https://media.discordapp.net/attachments/1065290084531834910/1070767819974791228/nano_.zshrc.png)
+2. In this editor, `#` followed by text is a comment. For actual alias, type `alias cbug = "PATH"`, replacing PATH with whatever path you call for `cbug`. If you use `~/` when calling `cbug`, replace it with `$HOME/`.
+![cbug alias](https://media.discordapp.net/attachments/1065290084531834910/1070767833421717605/nano_.zshrc_modified.png)
+3. Write the file by pressing `control + o`.
+4. Exit with `control + x`.
+3. Restart the terminal to use `cbug` by just typing `cbug` in the terminal.
